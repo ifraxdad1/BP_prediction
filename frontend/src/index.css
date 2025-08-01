@@ -1,0 +1,196 @@
+/* src/index.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer utilities {
+    .bg-primary {
+        background-color: #4ED7F1 !important;
+        /* background-color: #2D4F2B !important; */
+        /* background-color: #007074 !important; */
+        /* background-color: #347433 !important; */
+        /* background-color: #578FCA !important; */
+    }
+
+    .bg-primary-100 {
+        background-color: #E0FAFD !important;
+    }
+
+    .bg-primary-200 {
+        background-color: #B9F1FA !important;
+    }
+
+    .bg-primary-300 {
+        background-color: #92E8F8 !important;
+    }
+
+    .bg-primary-400 {
+        background-color: #6BDEF5 !important;
+    }
+
+    .bg-primary-500 {
+        background-color: #4ED7F1 !important;
+    }
+
+    .bg-primary-600 {
+        background-color: #36C3DC !important;
+    }
+
+    .bg-primary-700 {
+        background-color: #1F9FB5 !important;
+    }
+
+    .bg-primary-800 {
+        background-color: #157B8F !important;
+    }
+
+    .bg-primary-900 {
+        background-color: #0A586A !important;
+    }
+
+    .hover\:bg-primary-100 {
+        background-color: #E0FAFD !important;
+    }
+
+    .hover\:bg-primary-200 {
+        background-color: #B9F1FA !important;
+    }
+
+    .hover\:bg-primary-300 {
+        background-color: #92E8F8 !important;
+    }
+
+    .hover\:bg-primary-400 {
+        background-color: #6BDEF5 !important;
+    }
+
+    .hover\:bg-primary-500 {
+        background-color: #4ED7F1 !important;
+    }
+
+    .hover\:bg-primary-600 {
+        background-color: #11adc9 !important;
+    }
+
+    .hover\:bg-primary-700 {
+        background-color: #1F9FB5 !important;
+    }
+
+    .hover\:bg-primary-800 {
+        background-color: #157B8F !important;
+    }
+
+    .hover\:bg-primary-900 {
+        background-color: #0A586A !important;
+    }
+
+
+
+    .text-primary {
+        color: #4ED7F1 !important;
+    }
+
+    .border-primary {
+        border-color: #4ED7F1 !important;
+    }
+
+    /* 🔵 Hover variants */
+    .hover\:bg-primary:hover {
+        background-color: #1b7e92 !important;
+    }
+
+    .hover\:text-primary:hover {
+        color: #4ED7F1 !important;
+    }
+
+    .hover\:border-primary:hover {
+        border-color: #4ED7F1 !important;
+    }
+
+
+    .bg-black-100 {
+        background-color: #1a1a1a !important;
+        /* very dark gray */
+    }
+
+    .bg-black-200 {
+        background-color: #141414 !important;
+    }
+
+    .bg-black-300 {
+        background-color: #0f0f0f !important;
+    }
+
+    .bg-black-400 {
+        background-color: #0a0a0a !important;
+    }
+
+    .bg-black-500 {
+        background-color: #050505 !important;
+    }
+
+    .bg-black-600 {
+        background-color: #030303 !important;
+    }
+
+    .bg-black-700 {
+        background-color: #020202 !important;
+    }
+
+    .bg-black-800 {
+        background-color: #010101 !important;
+    }
+
+    .bg-black-900 {
+        background-color: #000000 !important;
+        /* pure black */
+    }
+
+    /* Hover variants */
+    .hover\:bg-black-100:hover {
+        background-color: #1a1a1a !important;
+    }
+
+    .hover\:bg-black-200:hover {
+        background-color: #141414 !important;
+    }
+
+    .hover\:bg-black-300:hover {
+        background-color: #0f0f0f !important;
+    }
+
+    .hover\:bg-black-400:hover {
+        background-color: #0a0a0a !important;
+    }
+
+    .hover\:bg-black-500:hover {
+        background-color: #050505 !important;
+    }
+
+    .hover\:bg-black-600:hover {
+        background-color: #030303 !important;
+    }
+
+    .hover\:bg-black-700:hover {
+        background-color: #020202 !important;
+    }
+
+    .hover\:bg-black-800:hover {
+        background-color: #010101 !important;
+    }
+
+    .hover\:bg-black-900:hover {
+        background-color: #000000 !important;
+    }
+
+}
+
+
+@layer base {
+    html {
+        font-family: 'DM Sans', sans-serif;
+    }
+}
